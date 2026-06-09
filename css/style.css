@@ -1,0 +1,310 @@
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff8f2;
+  color: black;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 1rem 6%;
+  background: #dcc3b5;
+  position: relative;
+}
+
+.nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #725f59;
+  font-weight: 700;
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #703327;
+  background: #fff8f2;
+}
+
+.menu-toggle {
+  display: none;
+  background: #9b4d3d;
+  color: white;
+  border: 0;
+  border-radius: 0.6rem;
+  padding: 0.5rem 0.7rem;
+  font-size: 1.2rem;
+}
+
+/* GENERELT */
+main {
+  width: min(1120px, 88%);
+  margin: 0 auto;
+}
+
+.section,
+.page-intro,
+.portfolio-list,
+.cta {
+  padding: 4rem 0;
+}
+
+/* HERO */
+.hero,
+.about-hero {
+  min-height: 72vh;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 2rem;
+  align-items: center;
+  padding: 4rem 0;
+}
+
+.about-hero {
+  grid-template-columns: 350px auto;
+  gap: 6rem;
+}
+
+.hero h1,
+.page-intro h1,
+.about-hero h1 {
+  font-size: 60px;
+  line-height: 1.05;
+  margin: 0 0 2rem;
+}
+
+.hero p,
+.page-intro p,
+.about-hero p,
+.case p,
+.cta p,
+.project-card p {
+  color: #725f59;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1.6rem;
+}
+
+/* KORT OG BILLEDER */
+.hero-card,
+.project-card,
+.case,
+.cta {
+  background: white;
+  border: 1px solid #ead8cf;
+  border-radius: 1.5rem;
+  box-shadow: 0 18px 45px rgba(83, 45, 34, 0.12);
+}
+
+.hero-card {
+  padding: 2rem;
+}
+
+.hero-card img {
+  width: 100%;
+  border-radius: 20px;
+}
+
+/* KNAPPER */
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  font-weight: 800;
+  padding: 0.85rem 1.15rem;
+  border-radius: 999px;
+  transition: transform 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn.primary {
+  background: #c5967b;
+  color: white;
+}
+
+.btn.portfolio,
+.btn.secondary {
+  background: white;
+  color: #703327;
+  border: 1px solid #ead8cf;
+}
+
+.btn.portfolio:hover,
+.btn.secondary:hover {
+  background: #dcc3b5;
+}
+
+/* FORSIDE PROJEKTER */
+.section-heading {
+  max-width: 680px;
+  margin-bottom: 1.5rem;
+}
+
+.section-heading h2,
+.cta h2 {
+  font-size: 40px;
+  margin: 0.2rem 0 1rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.project-card {
+  padding: 1.3rem;
+}
+
+.project-card h3 {
+  margin-top: 0;
+}
+
+.project-card a {
+  color: #703327;
+  font-weight: 800;
+}
+
+/* PORTFOLIO */
+.page-intro {
+  max-width: 650px;
+  margin-bottom: -4rem;
+}
+
+.portfolio-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.portfolio-list .case {
+  min-height: 260px;
+}
+
+.case {
+  margin: 1rem 0 1rem;
+}
+
+.case-content {
+  padding: clamp(1.4rem, 4vw, 2.4rem);
+}
+
+.case h1 {
+  font-size: 3rem;
+  margin: 1rem 0 2rem;
+}
+
+.case h2 {
+  font-size: 2rem;
+  margin: 3rem 0 1rem;
+}
+
+/* OM MIG */
+.two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.cta {
+  text-align: center;
+  padding: 2.5rem;
+  margin: 2rem 0 4rem;
+}
+
+.cta p {
+  max-width: 760px;
+  margin: 0 auto 1.5rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  color: #725f59;
+  border-top: 1px solid #ead8cf;
+}
+@media (max-width: 850px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    right: 1rem;
+    width: 220px;
+    display: none;
+    flex-direction: column;
+    padding: 1rem;
+    background: white;
+    border: 1px solid #ead8cf;
+    border-radius: 20px;
+  }
+
+  .nav.open {
+    display: flex;
+  }
+}
+
+@media (max-width: 560px) {
+  main {
+    width: 92%;
+  }
+
+  .hero,
+  .about-hero,
+  .two-columns {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .project-grid,
+  .portfolio-list {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .hero h1,
+  .page-intro h1,
+  .about-hero h1 {
+    font-size: 36px;
+  }
+
+  .hero-card {
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  .portfolio-list .case {
+    min-height: 300px;
+  }
+}
